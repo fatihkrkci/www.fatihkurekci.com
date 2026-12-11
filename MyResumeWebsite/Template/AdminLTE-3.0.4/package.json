@@ -156,7 +156,7 @@
   },
   "overrides": {
     "external-editor": {
-      "tmp": "0.2.6"
+      "tmp": "0.2.7"
     },
     "flat-cache": {
       "flatted": "3.4.2"
